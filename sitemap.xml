@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vion6276.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vion6276.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vion6276.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://vion6276.github.io/industrial</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vion6276.github.io/industrial"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vion6276.github.io/en/industrial"/>
+  </url>
+  <url>
+    <loc>https://vion6276.github.io/residential</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vion6276.github.io/residential"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vion6276.github.io/en/residential"/>
+  </url>
+  <url>
+    <loc>https://vion6276.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vion6276.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vion6276.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://vion6276.github.io/en/industrial</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vion6276.github.io/industrial"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vion6276.github.io/en/industrial"/>
+  </url>
+  <url>
+    <loc>https://vion6276.github.io/en/residential</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vion6276.github.io/residential"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vion6276.github.io/en/residential"/>
+  </url>
+  <url>
+    <loc>https://vion6276.github.io/llms.txt</loc>
+  </url>
+</urlset>
